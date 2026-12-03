@@ -98,12 +98,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
+| [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
 | [1254-number-of-closed-islands](https://github.com/Adarshraj28/DSA/tree/master/1254-number-of-closed-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
+| [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Adarshraj28/DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Adarshraj28/DSA/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Adarshraj28/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -287,5 +289,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Adarshraj28/DSA/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->

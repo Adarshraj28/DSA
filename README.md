@@ -94,10 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Adarshraj28/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Adarshraj28/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 ## Hash Table
 |  |

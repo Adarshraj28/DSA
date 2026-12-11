@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Adarshraj28/DSA/tree/master/0134-gas-station) |
 | [0152-maximum-product-subarray](https://github.com/Adarshraj28/DSA/tree/master/0152-maximum-product-subarray) |
 | [0174-dungeon-game](https://github.com/Adarshraj28/DSA/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/Adarshraj28/DSA/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Adarshraj28/DSA/tree/master/0221-maximal-square) |
 | [0312-burst-balloons](https://github.com/Adarshraj28/DSA/tree/master/0312-burst-balloons) |
 | [0368-largest-divisible-subset](https://github.com/Adarshraj28/DSA/tree/master/0368-largest-divisible-subset) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Adarshraj28/DSA/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Adarshraj28/DSA/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/Adarshraj28/DSA/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/Adarshraj28/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Adarshraj28/DSA/tree/master/0841-keys-and-rooms) |
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/Adarshraj28/DSA/tree/master/0063-unique-paths-ii) |
 | [0174-dungeon-game](https://github.com/Adarshraj28/DSA/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/Adarshraj28/DSA/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/Adarshraj28/DSA/tree/master/0221-maximal-square) |
 | [0733-flood-fill](https://github.com/Adarshraj28/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Adarshraj28/DSA/tree/master/0994-rotting-oranges) |
@@ -273,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Adarshraj28/DSA/tree/master/0200-number-of-islands) |
 | [1254-number-of-closed-islands](https://github.com/Adarshraj28/DSA/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Adarshraj28/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Prime Factorization

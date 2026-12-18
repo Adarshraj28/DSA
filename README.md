@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/Adarshraj28/DSA/tree/master/1025-divisor-game) |
 | [1049-last-stone-weight-ii](https://github.com/Adarshraj28/DSA/tree/master/1049-last-stone-weight-ii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Adarshraj28/DSA/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1387-sort-integers-by-the-power-value](https://github.com/Adarshraj28/DSA/tree/master/1387-sort-integers-by-the-power-value) |
 | [1668-maximum-repeating-substring](https://github.com/Adarshraj28/DSA/tree/master/1668-maximum-repeating-substring) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Adarshraj28/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Adarshraj28/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0368-largest-divisible-subset](https://github.com/Adarshraj28/DSA/tree/master/0368-largest-divisible-subset) |
 | [0792-number-of-matching-subsequences](https://github.com/Adarshraj28/DSA/tree/master/0792-number-of-matching-subsequences) |
+| [1387-sort-integers-by-the-power-value](https://github.com/Adarshraj28/DSA/tree/master/1387-sort-integers-by-the-power-value) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -354,4 +356,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/Adarshraj28/DSA/tree/master/0583-delete-operation-for-two-strings) |
+## Memoization
+|  |
+| ------- |
+| [1387-sort-integers-by-the-power-value](https://github.com/Adarshraj28/DSA/tree/master/1387-sort-integers-by-the-power-value) |
 <!---LeetCode Topics End-->

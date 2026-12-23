@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Adarshraj28/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Adarshraj28/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Adarshraj28/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Adarshraj28/DSA/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Adarshraj28/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Adarshraj28/DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Adarshraj28/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Adarshraj28/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2578-split-with-minimum-sum](https://github.com/Adarshraj28/DSA/tree/master/2578-split-with-minimum-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Adarshraj28/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Adarshraj28/DSA/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Adarshraj28/DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Adarshraj28/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 ## Bracket Sequences
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Adarshraj28/DSA/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Adarshraj28/DSA/tree/master/1254-number-of-closed-islands) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Adarshraj28/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Adarshraj28/DSA/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Adarshraj28/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Brainteaser
 |  |

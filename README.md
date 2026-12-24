@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/Adarshraj28/DSA/tree/master/2413-smallest-even-multiple) |
 | [2485-find-the-pivot-integer](https://github.com/Adarshraj28/DSA/tree/master/2485-find-the-pivot-integer) |
 | [2578-split-with-minimum-sum](https://github.com/Adarshraj28/DSA/tree/master/2578-split-with-minimum-sum) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Adarshraj28/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Adarshraj28/DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Adarshraj28/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Tree
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Adarshraj28/DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Adarshraj28/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2578-split-with-minimum-sum](https://github.com/Adarshraj28/DSA/tree/master/2578-split-with-minimum-sum) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/Adarshraj28/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Adarshraj28/DSA/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3402-minimum-operations-to-make-columns-strictly-increasing](https://github.com/Adarshraj28/DSA/tree/master/3402-minimum-operations-to-make-columns-strictly-increasing) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Adarshraj28/DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |

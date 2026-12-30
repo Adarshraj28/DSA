@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-minimum-distance-to-the-target-element](https://github.com/Adarshraj28/DSA/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Adarshraj28/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Adarshraj28/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Adarshraj28/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2540-minimum-common-value](https://github.com/Adarshraj28/DSA/tree/master/2540-minimum-common-value) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Adarshraj28/DSA/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Adarshraj28/DSA/tree/master/0819-most-common-word) |
 | [0997-find-the-town-judge](https://github.com/Adarshraj28/DSA/tree/master/0997-find-the-town-judge) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Adarshraj28/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2540-minimum-common-value](https://github.com/Adarshraj28/DSA/tree/master/2540-minimum-common-value) |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Adarshraj28/DSA/tree/master/3487-maximum-unique-subarray-sum-after-deletion) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Adarshraj28/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/Adarshraj28/DSA/tree/master/0368-largest-divisible-subset) |
 | [0792-number-of-matching-subsequences](https://github.com/Adarshraj28/DSA/tree/master/0792-number-of-matching-subsequences) |
 | [1387-sort-integers-by-the-power-value](https://github.com/Adarshraj28/DSA/tree/master/1387-sort-integers-by-the-power-value) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Adarshraj28/DSA/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2578-split-with-minimum-sum](https://github.com/Adarshraj28/DSA/tree/master/2578-split-with-minimum-sum) |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Adarshraj28/DSA/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
@@ -351,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Adarshraj28/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Euclidean Algorithm
 |  |
@@ -406,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Adarshraj28/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
 ## Queue
 |  |
 | ------- |

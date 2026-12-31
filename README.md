@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2578-split-with-minimum-sum](https://github.com/Adarshraj28/DSA/tree/master/2578-split-with-minimum-sum) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/Adarshraj28/DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Adarshraj28/DSA/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Adarshraj28/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Adarshraj28/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/Adarshraj28/DSA/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Tree
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Adarshraj28/DSA/tree/master/0078-subsets) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Adarshraj28/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Adarshraj28/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Union-Find
 |  |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Adarshraj28/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Adarshraj28/DSA/tree/master/2169-count-operations-to-obtain-zero) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Adarshraj28/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Enumeration
 |  |
 | ------- |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Adarshraj28/DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Adarshraj28/DSA/tree/master/2094-finding-3-digit-even-numbers) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/Adarshraj28/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Queue
 |  |
 | ------- |
